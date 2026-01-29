@@ -1,0 +1,1 @@
+驱动适配于MCHOSE 8K Dongle和MCHOSE A7 Pro。
